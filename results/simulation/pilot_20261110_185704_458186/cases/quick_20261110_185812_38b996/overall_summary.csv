@@ -1,0 +1,5 @@
+Method,Attempted,Completed,NotCompleted,Mean_mm,RMSE_mm,Median_mm,P95_mm,Max_mm
+M0 Last observation,5,0,5,NaN,NaN,NaN,NaN,NaN
+M1 Linear regression,5,0,5,NaN,NaN,NaN,NaN,NaN
+M2 Alpha-beta,5,0,5,NaN,NaN,NaN,NaN,NaN
+M3 Kalman,5,0,5,NaN,NaN,NaN,NaN,NaN

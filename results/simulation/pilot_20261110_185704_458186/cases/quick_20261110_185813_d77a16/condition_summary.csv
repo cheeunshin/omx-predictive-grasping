@@ -1,0 +1,5 @@
+ConditionID,Method,Mode,Speed_mm_s,Noise_mm,Delay_s,Horizon_s,DropoutFraction,Attempted,Completed,NotCompleted,Mean_mm,RMSE_mm,Median_mm,P95_mm,Max_mm
+1,M0 Last observation,varying,15,1.2,0.12,0.8,0,5,0,5,NaN,NaN,NaN,NaN,NaN
+1,M1 Linear regression,varying,15,1.2,0.12,0.8,0,5,0,5,NaN,NaN,NaN,NaN,NaN
+1,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,5,0,5,NaN,NaN,NaN,NaN,NaN
+1,M3 Kalman,varying,15,1.2,0.12,0.8,0,5,0,5,NaN,NaN,NaN,NaN,NaN

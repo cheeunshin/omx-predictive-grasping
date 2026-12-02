@@ -1,0 +1,71 @@
+CaseID,Family,LevelLabel,Mode,Speed_mm_s,Horizon_s,Noise_mm,Delay_s,DropoutFraction,FrameRate_Hz,ObservationDuration_s,AssumedNoise_mm,OutputFolder
+1,SpeedTime,v=5 T=0.2,steady,5,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185705_5a767d
+2,SpeedTime,v=5 T=0.8,steady,5,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185708_1d8a6e
+3,SpeedTime,v=5 T=1.6,steady,5,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185709_1d6053
+4,SpeedTime,v=15 T=0.2,steady,15,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185710_cd3859
+5,SpeedTime,v=15 T=0.8,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185711_270912
+6,SpeedTime,v=15 T=1.6,steady,15,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185712_2bdb5b
+7,SpeedTime,v=30 T=0.2,steady,30,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185712_c1df8c
+8,SpeedTime,v=30 T=0.8,steady,30,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185713_8385e0
+9,SpeedTime,v=30 T=1.6,steady,30,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185714_086d24
+10,SpeedTime,v=5 T=0.2,varying,5,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185716_641b90
+11,SpeedTime,v=5 T=0.8,varying,5,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185719_c44690
+12,SpeedTime,v=5 T=1.6,varying,5,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185722_1f9301
+13,SpeedTime,v=15 T=0.2,varying,15,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185725_0bc350
+14,SpeedTime,v=15 T=0.8,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185727_2b825f
+15,SpeedTime,v=15 T=1.6,varying,15,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185728_4fda0e
+16,SpeedTime,v=30 T=0.2,varying,30,0.2,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185729_c6a076
+17,SpeedTime,v=30 T=0.8,varying,30,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185731_09e3e1
+18,SpeedTime,v=30 T=1.6,varying,30,1.6,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185732_72e518
+19,Noise,0 mm,steady,15,0.8,0,0.12,0,30,2,0,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185733_0892b9
+20,Noise,0.5 mm,steady,15,0.8,0.5,0.12,0,30,2,0.5,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185734_896e75
+21,Noise,1.2 mm,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185735_c9d07d
+22,Noise,2 mm,steady,15,0.8,2,0.12,0,30,2,2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185736_f8812f
+23,Noise,4 mm,steady,15,0.8,4,0.12,0,30,2,4,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185737_fe4138
+24,Delay,0 s,steady,15,0.8,1.2,0,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185737_338aad
+25,Delay,0.1 s,steady,15,0.8,1.2,0.1,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185738_2164e6
+26,Delay,0.3 s,steady,15,0.8,1.2,0.3,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185739_3d13ec
+27,Delay,0.6 s,steady,15,0.8,1.2,0.6,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185740_1ad433
+28,Dropout,0 percent,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185741_2b09bb
+29,Dropout,10 percent,steady,15,0.8,1.2,0.12,0.1,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185742_bf4e2b
+30,Dropout,30 percent,steady,15,0.8,1.2,0.12,0.3,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185743_cedfd9
+31,Dropout,50 percent,steady,15,0.8,1.2,0.12,0.5,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185745_f7c3fd
+32,FrameRate,30 Hz,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185748_cce32a
+33,FrameRate,15 Hz,steady,15,0.8,1.2,0.12,0,15,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185749_9bd5f5
+34,FrameRate,10 Hz,steady,15,0.8,1.2,0.12,0,10,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185751_55d984
+35,FrameRate,5 Hz,steady,15,0.8,1.2,0.12,0,5,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185753_a84fb0
+36,ObservationDuration,0.5 s,steady,15,0.8,1.2,0.12,0,30,0.5,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185753_abe9b2
+37,ObservationDuration,1 s,steady,15,0.8,1.2,0.12,0,30,1,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185754_392b19
+38,ObservationDuration,2 s,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185755_8de32f
+39,ObservationDuration,4 s,steady,15,0.8,1.2,0.12,0,30,4,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185757_01275a
+40,AssumedNoise,assumed 0.3 mm,steady,15,0.8,1.2,0.12,0,30,2,0.3,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185758_530254
+41,AssumedNoise,assumed 0.6 mm,steady,15,0.8,1.2,0.12,0,30,2,0.6,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185759_4c8ffc
+42,AssumedNoise,assumed 1.2 mm,steady,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185800_2c3dd3
+43,AssumedNoise,assumed 2.4 mm,steady,15,0.8,1.2,0.12,0,30,2,2.4,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185800_8ad844
+44,AssumedNoise,assumed 4.8 mm,steady,15,0.8,1.2,0.12,0,30,2,4.8,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185801_5e8ad1
+45,Noise,0 mm,varying,15,0.8,0,0.12,0,30,2,0,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185801_eaeb2d
+46,Noise,0.5 mm,varying,15,0.8,0.5,0.12,0,30,2,0.5,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185802_003f99
+47,Noise,1.2 mm,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185802_077e26
+48,Noise,2 mm,varying,15,0.8,2,0.12,0,30,2,2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185803_7ec5b8
+49,Noise,4 mm,varying,15,0.8,4,0.12,0,30,2,4,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185804_9d2619
+50,Delay,0 s,varying,15,0.8,1.2,0,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185804_f3e077
+51,Delay,0.1 s,varying,15,0.8,1.2,0.1,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185805_893f50
+52,Delay,0.3 s,varying,15,0.8,1.2,0.3,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185806_ffdea6
+53,Delay,0.6 s,varying,15,0.8,1.2,0.6,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185806_8ae02b
+54,Dropout,0 percent,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185807_6918d3
+55,Dropout,10 percent,varying,15,0.8,1.2,0.12,0.1,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185808_1f6219
+56,Dropout,30 percent,varying,15,0.8,1.2,0.12,0.3,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185808_660a2b
+57,Dropout,50 percent,varying,15,0.8,1.2,0.12,0.5,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185809_dd413a
+58,FrameRate,30 Hz,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185809_b0f6ab
+59,FrameRate,15 Hz,varying,15,0.8,1.2,0.12,0,15,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185810_5952eb
+60,FrameRate,10 Hz,varying,15,0.8,1.2,0.12,0,10,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185811_9c0ff3
+61,FrameRate,5 Hz,varying,15,0.8,1.2,0.12,0,5,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185811_cfe987
+62,ObservationDuration,0.5 s,varying,15,0.8,1.2,0.12,0,30,0.5,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185812_38b996
+63,ObservationDuration,1 s,varying,15,0.8,1.2,0.12,0,30,1,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185813_d77a16
+64,ObservationDuration,2 s,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185816_6cc600
+65,ObservationDuration,4 s,varying,15,0.8,1.2,0.12,0,30,4,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185817_6dee79
+66,AssumedNoise,assumed 0.3 mm,varying,15,0.8,1.2,0.12,0,30,2,0.3,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185819_694020
+67,AssumedNoise,assumed 0.6 mm,varying,15,0.8,1.2,0.12,0,30,2,0.6,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185820_f0762f
+68,AssumedNoise,assumed 1.2 mm,varying,15,0.8,1.2,0.12,0,30,2,1.2,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185822_003c23
+69,AssumedNoise,assumed 2.4 mm,varying,15,0.8,1.2,0.12,0,30,2,2.4,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185824_093273
+70,AssumedNoise,assumed 4.8 mm,varying,15,0.8,1.2,0.12,0,30,2,4.8,C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186\cases\quick_20261110_185825_17fabb

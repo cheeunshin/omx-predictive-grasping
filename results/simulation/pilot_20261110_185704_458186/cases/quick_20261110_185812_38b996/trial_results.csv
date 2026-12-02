@@ -1,0 +1,21 @@
+TrialID,ConditionID,Repeat,Seed,Method,Mode,Speed_mm_s,Noise_mm,Delay_s,Horizon_s,DropoutFraction,RequestedArmTime_s,ArmTime_s,TargetTime_s,ObservationAge_s,EffectiveHorizon_s,PredX_mm,PredY_mm,ActualX_mm,ActualY_mm,CenterError_mm,OrbitAngleError_deg,Status,ErrorID,Message
+1,1,1,1,M0 Last observation,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+1,1,1,1,M1 Linear regression,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+1,1,1,1,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+1,1,1,1,M3 Kalman,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+2,1,2,2,M0 Last observation,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+2,1,2,2,M1 Linear regression,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+2,1,2,2,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+2,1,2,2,M3 Kalman,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+3,1,3,3,M0 Last observation,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+3,1,3,3,M1 Linear regression,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+3,1,3,3,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+3,1,3,3,M3 Kalman,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+4,1,4,4,M0 Last observation,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+4,1,4,4,M1 Linear regression,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+4,1,4,4,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+4,1,4,4,M3 Kalman,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+5,1,5,5,M0 Last observation,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+5,1,5,5,M1 Linear regression,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+5,1,5,5,M2 Alpha-beta,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.
+5,1,5,5,M3 Kalman,varying,15,1.2,0.12,0.8,0,0.5,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,not_ready,OMX:Warmup,Run for at least 0.5 simulated seconds first.

@@ -1,0 +1,15 @@
+OMX automated prediction experiment
+Preset: quick
+Conditions: 1
+Trials: 5
+Method evaluations: 20
+Wall-clock runtime: 0.420 seconds
+Plots: not requested
+Each trial resets environment and estimator states. The four methods
+use identical delivered observations within each trial. Different conditions
+reuse seed numbers intentionally (common random numbers). Arm times cycle
+through the preselected list; they are not selected from performance.
+The results measure synthetic future-position error, NOT physical grasp success.
+R uses the known configured synthetic measurement noise; this is an assumption.
+Parameters are fixed, not optimized on the evaluation data.
+Global/pooled plots do not establish a universal best method. Inspect per-condition CSV.

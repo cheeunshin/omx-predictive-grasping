@@ -1,0 +1,9 @@
+Original sessions: 350
+Previously completed: 330
+Retried only: 20
+Merged completed: 350
+Merged method rows: 1400
+Previously completed rows unchanged: verified with isequaln
+Original result directory: C:\Users\신채은\OneDrive\바탕 화면\졸업작품\OMX_MATLAB_v3\omx_comparison_results\pilot_20261110_185704_458186
+Retry and plot elapsed seconds: 96.568
+This is not a fresh 350-session run or independent extra replication.

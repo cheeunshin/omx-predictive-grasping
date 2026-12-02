@@ -1,0 +1,81 @@
+GlobalTrialID,ConditionID,Seed,Method,OldStatus,OldMessage,NewStatus
+176,36,1,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+176,36,1,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+176,36,1,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+176,36,1,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+177,36,2,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+177,36,2,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+177,36,2,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+177,36,2,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+178,36,3,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+178,36,3,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+178,36,3,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+178,36,3,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+179,36,4,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+179,36,4,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+179,36,4,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+179,36,4,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+180,36,5,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+180,36,5,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+180,36,5,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+180,36,5,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+181,37,1,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+181,37,1,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+181,37,1,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+181,37,1,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+182,37,2,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+182,37,2,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+182,37,2,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+182,37,2,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+183,37,3,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+183,37,3,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+183,37,3,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+183,37,3,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+184,37,4,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+184,37,4,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+184,37,4,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+184,37,4,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+185,37,5,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+185,37,5,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+185,37,5,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+185,37,5,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+306,62,1,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+306,62,1,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+306,62,1,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+306,62,1,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+307,62,2,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+307,62,2,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+307,62,2,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+307,62,2,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+308,62,3,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+308,62,3,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+308,62,3,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+308,62,3,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+309,62,4,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+309,62,4,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+309,62,4,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+309,62,4,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+310,62,5,M0 Last observation,not_ready,Run for at least 0.5 simulated seconds first.,completed
+310,62,5,M1 Linear regression,not_ready,Run for at least 0.5 simulated seconds first.,completed
+310,62,5,M2 Alpha-beta,not_ready,Run for at least 0.5 simulated seconds first.,completed
+310,62,5,M3 Kalman,not_ready,Run for at least 0.5 simulated seconds first.,completed
+311,63,1,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+311,63,1,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+311,63,1,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+311,63,1,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+312,63,2,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+312,63,2,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+312,63,2,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+312,63,2,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+313,63,3,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+313,63,3,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+313,63,3,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+313,63,3,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+314,63,4,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+314,63,4,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+314,63,4,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+314,63,4,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed
+315,63,5,M0 Last observation,not_ready,Run for at least 1.0 simulated seconds first.,completed
+315,63,5,M1 Linear regression,not_ready,Run for at least 1.0 simulated seconds first.,completed
+315,63,5,M2 Alpha-beta,not_ready,Run for at least 1.0 simulated seconds first.,completed
+315,63,5,M3 Kalman,not_ready,Run for at least 1.0 simulated seconds first.,completed

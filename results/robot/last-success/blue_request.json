@@ -1,0 +1,21 @@
+{
+  "circle_model": {
+    "reference_s": 20752.047493463,
+    "center_mm": [
+      0.37869505092329026,
+      -4.723005132169348
+    ],
+    "radius_mm": 55.322231174069884,
+    "omega_rad_s": -0.17158938578757887,
+    "phase_rad": -3.76143502160722,
+    "radial_std_mm": 0.24738428671474258,
+    "reacquisition_s": 4.9330975910015695,
+    "angular_fit_rmse_mm": 0.26239038296443756
+  },
+  "color": "blue",
+  "mode": "THREE_COLOR_SEQUENCE",
+  "closing_delay_s": 0.86,
+  "sequence_id": "dc4bceaf9dc440de94509876ac4200fa",
+  "request_id": "24446fb98f3d4db697702f2eb9700472",
+  "completion_path": "/tmp/omx_intercept_request_24446fb98f3d4db697702f2eb9700472.json.complete.json"
+}

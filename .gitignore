@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+config/omx_rgb_hsv.json
+robot/omx_prediction_logs/
+robot/omx_sequence_logs/
+simulation/matlab/omx_batch_results/
+simulation/matlab/omx_comparison_results/

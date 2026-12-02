@@ -1,0 +1,34 @@
+{"event": "sequence_started", "host_s": 20640.907051853, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "order": ["red", "blue", "green"], "run": true, "build_id": "restored_20261130_v1"}
+{"event": "observation_started", "host_s": 20641.407132771, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "initial": true, "completed": []}
+{"event": "tracking_status", "host_s": 20641.501589884, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20646.467116119, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20651.467972637, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20656.470798265, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20661.536804659, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20666.546711912, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20671.604969926, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20676.604801617, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20681.676591833, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": true, "previous_removed": {}}
+{"event": "sequence_committed", "host_s": 20684.815445505, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "order": ["red", "blue", "green"]}
+{"event": "tracking_status", "host_s": 20686.675378636, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": true, "previous_removed": {}}
+{"event": "tracking_status", "host_s": 20691.678143029, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "counts": {"red": 1, "blue": 1, "green": 1}, "model_ready": true, "previous_removed": {}}
+{"event": "target_selected", "host_s": 20692.826171379, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "preview_xy_mm": [56.62171597207304, 1.0648741179955081], "request_id": "3154beab812f4a8a826b925374639dd8"}
+{"event": "robot_started", "host_s": 20692.870971298, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "request_id": "3154beab812f4a8a826b925374639dd8"}
+{"event": "robot_completed", "host_s": 20738.251999162, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "red", "completed": ["red"]}
+{"event": "observation_started", "host_s": 20738.714057612, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "initial": false, "completed": ["red"]}
+{"event": "tracking_status", "host_s": 20738.734342887, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "counts": {"red": 0, "blue": 1, "green": 1}, "model_ready": false, "previous_removed": {"red": false}}
+{"event": "tracking_status", "host_s": 20743.725454529, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "counts": {"red": 0, "blue": 1, "green": 1}, "model_ready": true, "previous_removed": {"red": true}}
+{"event": "tracking_status", "host_s": 20748.791770617, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "counts": {"red": 0, "blue": 1, "green": 1}, "model_ready": true, "previous_removed": {"red": true}}
+{"event": "target_selected", "host_s": 20752.06953707, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "preview_xy_mm": [55.20333155400867, 2.6802707901361034], "request_id": "24446fb98f3d4db697702f2eb9700472"}
+{"event": "robot_started", "host_s": 20752.1103757, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "request_id": "24446fb98f3d4db697702f2eb9700472"}
+{"event": "robot_completed", "host_s": 20792.077824466, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "blue", "completed": ["red", "blue"]}
+{"event": "observation_started", "host_s": 20792.553355126, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "initial": false, "completed": ["red", "blue"]}
+{"event": "tracking_status", "host_s": 20792.567239217, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "counts": {"red": 0, "blue": 0, "green": 1}, "model_ready": false, "previous_removed": {"red": false, "blue": false}}
+{"event": "tracking_status", "host_s": 20797.616320013, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "counts": {"red": 0, "blue": 0, "green": 1}, "model_ready": true, "previous_removed": {"red": true, "blue": true}}
+{"event": "tracking_status", "host_s": 20802.622399548, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "counts": {"red": 0, "blue": 0, "green": 1}, "model_ready": true, "previous_removed": {"red": true, "blue": true}}
+{"event": "tracking_status", "host_s": 20807.730864637, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "counts": {"red": 0, "blue": 0, "green": 1}, "model_ready": true, "previous_removed": {"red": true, "blue": true}}
+{"event": "target_selected", "host_s": 20811.827399904, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "preview_xy_mm": [57.238365780647904, 1.2853526160962412], "request_id": "c1f3e5117edb49b195094caa76e51e75"}
+{"event": "robot_started", "host_s": 20811.861420065, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "request_id": "c1f3e5117edb49b195094caa76e51e75"}
+{"event": "robot_completed", "host_s": 20848.027313924, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "color": "green", "completed": ["red", "blue", "green"]}
+{"event": "turntable_colors_absent", "host_s": 20849.364978385, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "colors": ["red", "blue", "green"]}
+{"event": "sequence_complete", "host_s": 20849.368549536, "sequence_id": "dc4bceaf9dc440de94509876ac4200fa", "completed": ["red", "blue", "green"]}

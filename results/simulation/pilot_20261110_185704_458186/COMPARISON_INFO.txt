@@ -1,0 +1,14 @@
+Cases: 70
+Sessions: 350
+Method evaluations: 1400
+Elapsed seconds: 341.71
+Reference speed: 15 mm/s; horizon: 0.8 s.
+Motion modes are NEVER pooled in the root plots. The main grid crosses
+speed and horizon. Extra scans change one factor with other settings fixed.
+ObservationDuration changes the start of forecasting as well as warmup data;
+in varying motion it also changes motion phase. It is not a pure data-volume effect.
+Known geometry and synthetic noise R are still assumptions. Filters use fixed
+parameters, including across frame rates. This is not a tuned optimum comparison.
+Heatmap colors are scaled independently by method. Compare printed numeric RMSE.
+M3_minus_M1_mm < 0 means Kalman had less error in that paired trial.
+No confidence intervals or significance test is performed. No contact physics.
