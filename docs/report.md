@@ -204,7 +204,7 @@ DYNAMIXEL 모터는 Goal Position에 목표 위치를 지정하고 Present Posit
 
 표 3-1 시스템 구성 요소와 역할
 
-![보고서 포함 자료 image1.png](assets/image1.png)
+> 원본에 포함된 장치 배치 사진 image1.png는 업로드 검토 오류로 전송 대기 중입니다.
 
 그림 3-1. 로봇팔·카메라·회전판·OpenRB 제어보드 및 세 분류 통의 실제 배치
 
