@@ -26,6 +26,7 @@ MATLAB에서는 네 예측기의 오차를 비교했습니다. 실물에서는 �
 | 시행착오와 이전 버전 | [개발 과정](docs/06-development.md) |
 | 보고서 전체 내용 | [최신 보고서 전환본](docs/report.md) |
 | 확보 자료와 아직 없는 자료 | [자료 현황](docs/07-materials.md) |
+| 포맷 전 백업과 복원 | [백업·복원 안내](docs/08-backup-restore.md) |
 
 웹사이트 형태의 설명은 [index.html](index.html)에 준비되어 있습니다. GitHub Pages를 활성화하면 같은 내용을 웹에서 읽을 수 있습니다. 배포 절차는 [실행 가이드](docs/04-running.md)에 있습니다.
 
@@ -87,7 +88,7 @@ omx_turntable_demo
 report = omx_run_comparison('pilot');
 ```
 
-로봇 실행에는 실험 배치·모터 설정·HSV 설정·컨테이너 준비가 필요합니다. 자세한 순서는 [실행 가이드](docs/04-running.md)를 따릅니다. 최종 실험의 별도 HSV JSON과 시연 영상 파일은 현재 확보 목록에 없어, 전체 장비를 복제하는 절차는 이 자료만으로 완결되지 않습니다.
+로봇 실행에는 실험 배치·모터 설정·HSV 설정·컨테이너 준비가 필요합니다. 자세한 순서는 [실행 가이드](docs/04-running.md)를 따릅니다. 실제 HSV 설정과 변경된 Docker 환경은 포맷 전 별도 백업을 생성해 Windows로 전송했고, 5개 파일의 SHA-256 일치를 확인했습니다. 실제 HSV JSON과 환경 아카이브 자체는 GitHub에 업로드되지 않았고 시연 영상도 미확보 상태이므로, 이 저장소만으로 전체 장비 재현이 완결되지는 않습니다. 자세한 보관 범위와 복원 순서는 [백업·복원 안내](docs/08-backup-restore.md)에 기록했습니다.
 
 ## 참여
 

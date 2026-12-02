@@ -16,6 +16,10 @@
 | MATLAB 자체 점검·재실행 | 수행하지 못함: MATLAB/Octave 없음 |
 | 카메라·실물 로봇 실행 | 수행하지 않음: 장비 연결 없음 |
 | 원본 파일 SHA-256 | 686개 코드·결과·이미지·이전 패키지 일치 |
-| GitHub 게시·Pages 배포 | 별도 확인 필요 |
+| GitHub 게시·Pages 배포 | 파일 게시와 원본 해시 대조 완료; 원본 2개는 미전송, Pages 배포는 미실행 |
 
 모터를 움직이거나 새 실험 결과를 생성하지 않았습니다. Python 자체 점검은 기존 소스가 제공하는 카메라 없는 검사입니다.
+
+## 2026-12-03 포맷 전 백업 검증
+
+사용자가 젯슨에서 실행한 백업 생성 및 tar 검사 결과와 Windows PowerShell 출력을 확인했습니다. `host_project.tar.gz`, `host_device_rules.tar.gz`, `docker_environment.tar`, `container_settings.json`, `system_info.txt`의 SHA-256이 전송 전후 모두 일치했습니다. 실제 파일 내용을 이 환경에서 열어 개별 설정까지 대조하거나 새 장비에서 복원 실행한 것은 아닙니다. 상세 범위는 [백업·복원 안내](08-backup-restore.md)를 참고합니다.

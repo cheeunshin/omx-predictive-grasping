@@ -44,11 +44,11 @@ report = omx_run_comparison('pilot');
 | 장비 | OMX-F, OpenRB-150, 카메라, 같은 관측 자세와 실험 배치 |
 | 설정 | 해당 조명의 HSV JSON, 실제 모터 모드·한계·오류 상태 |
 
-정확한 OS·라이브러리 버전 고정 파일과 컨테이너 이미지/Dockerfile은 확보 자료에 없습니다. 원본 제어 실행은 `/tmp/omx_check_sdk`를 `PYTHONPATH`에 추가합니다. 이 경로 또는 컨테이너 Python 환경에서 `dynamixel_sdk`가 실제로 import 가능한지 확인해야 합니다.
+포맷 전 점검에서 Ubuntu 22.04.5, aarch64, L4T R36.4.7과 `robotis/open-manipulator:5.1.4` 기반 컨테이너를 확인했습니다. 변경된 컨테이너는 `omx-backup:preformat`으로 저장해 Windows에 별도 백업했습니다. 백업 이미지 자체와 Dockerfile은 GitHub에 없으며 호스트 pip·OpenCV 빌드의 완전한 버전 고정도 남아 있습니다. [백업·복원 안내](08-backup-restore.md)를 함께 확인합니다. 원본 제어 실행은 `/tmp/omx_check_sdk`를 `PYTHONPATH`에 추가합니다. 이 경로 또는 컨테이너 Python 환경에서 `dynamixel_sdk`가 실제로 import 가능한지 확인해야 합니다.
 
 ### HSV와 보정
 
-최종 실험에서 별도로 저장한 `omx_rgb_hsv.json` 파일은 현재 확보하지 못했습니다. 코드의 `DEFAULT`에서 만든 [`config/omx_rgb_hsv.example.json`](../config/omx_rgb_hsv.example.json)은 초기 예제이며 성공 당시 설정으로 표시하지 않습니다. `omx_rgb_disk100.py`의 조절 화면에서 실제 조명에 맞게 설정하고 저장합니다.
+실제 `Downloads/omx_rgb_hsv.json`의 존재를 확인하고 `host_project.tar.gz`에 상위 폴더를 백업했습니다. 해당 파일의 개별 내용은 아직 제출받지 못했으므로 GitHub에는 실측 설정으로 추가하지 않았습니다. 코드의 `DEFAULT`에서 만든 [`config/omx_rgb_hsv.example.json`](../config/omx_rgb_hsv.example.json)은 초기 예제이며 성공 당시 설정으로 표시하지 않습니다. `omx_rgb_disk100.py`의 조절 화면에서 실제 조명에 맞게 설정하고 저장합니다.
 
 ```bash
 cd robot
